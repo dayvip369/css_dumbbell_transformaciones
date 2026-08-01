@@ -1,0 +1,80 @@
+body {
+  font-family: Nunito, 'Open Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  width: 90%;
+  margin: 0 auto;
+  background-color: slategray;
+}
+
+table {
+  width: 99%;
+  background-color: gainsboro;
+  border-collapse: separate;
+  /* Es importante usar 'separate' */
+  border-spacing: 3px;
+  /* Espaciado entre celdas p/ apreciar el efecto de bordes redondeados */
+  border-radius: 8px;
+}
+
+tr {
+  border: 1px solid black;
+}
+
+td, 
+th {
+  text-align: center;
+  height: 1.5em;
+  border: 1px solid black;
+  background-color: whitesmoke;
+}
+
+td {
+  vertical-align: super;
+  padding: 1em 0;
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 1px 1px 1px 1px rgba(32, 32, 32, 0.3);
+  border-color: gainsboro;
+  color: slategrey;
+}
+
+th {
+  color: white;
+  background-color: slategrey;
+  font-weight: 900;
+  border-radius: 5px;
+  box-shadow: 1px 1px 1px 1px rgba(32, 32, 32, 0.3);
+  text-shadow: 1px 1px 1px rgba(32, 32, 32, 0.3);
+  border-color: slategrey;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 3px;
+}
+
+h1 {
+  font-weight: 900;
+  color: rgb(240, 206, 13);
+  text-shadow: 1px 1px 1px rgba(32, 32, 32, 0.3);
+  }
+
+.emoderecha{
+ background-color: rgb(132, 196, 36);
+ transform: rotate(5deg);
+ border-color: slategrey;
+ box-shadow: 1px 1px 1px 1px rgba(32, 32, 32, 0.3);
+}
+
+.emoizquierda{
+ background-color: rgb(132, 196, 36);
+ transform: rotate(-5deg);
+  /* Rota el texto 5 grados, el signo menos indica sentido antihorario. */
+ border-color: slategrey;
+ box-shadow: 1px 1px 1px 1px rgba(32, 32, 32, 0.3);
+}
+
+.emoji {
+ font-size: 2rem; 
+ text-shadow: 1px 1px 1px rgba(32, 32, 32, 0.3);
+}
